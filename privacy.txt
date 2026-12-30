@@ -1,6 +1,6 @@
 Deme! Gizlilik Politikası
 
-30 Aralık 2026 · Hüseyin Emre Gülen
+31 Aralık 2026 · Hüseyin Emre Gülen
 
 Cihazında saklanan bilgiler
 
@@ -15,6 +15,10 @@ Bağlantı şifreli değildir. Yalnızca güvendiğin bir ağda ve tanıdığın
 Verilerin kullanımı
 
 Oyun verileri geliştiricinin sunucusuna gönderilmez. Uygulamada reklam, analiz veya izleme hizmeti yoktur. Kişisel veriler satılmaz. Oyun mikrofon, kamera, kişiler veya kesin konum bilgisine erişmez. Google Play ve işletim sisteminin kendi hizmetleri onların gizlilik kurallarına tabidir.
+
+Google Play güncellemeleri
+
+Android’de 1.1.1 sürümünden itibaren oyun, Google Play üzerinden sürüm kontrolü yapar. Google Play, güncelleme olup olmadığını ve indirme boyutunu belirlemek için cihazla ilgili teknik bilgileri, uygulama sürümünü ve yüklü modül ve varlık paketlerinin listesini şifreli olarak işler. Bu kontrole oyun kartları, takma adlar ve çizimler dahil değildir. Güncelleme varsa devam etmek için yeni sürümü yüklemen gerekir.
 
 Destek ve silme talepleri
 

@@ -1,0 +1,21 @@
+Deme! Gizlilik Politikası
+
+30 Aralık 2026 · Hüseyin Emre Gülen
+
+Cihazında saklanan bilgiler
+
+Deme! hesap açmanı istemez. Seçtiğin takma ad, avatar ve ses tercihi sonraki açılışlarda kullanılmak üzere cihazında saklanır. Takma adını ve avatarını Profil bölümünden değiştirebilirsin. Uygulama verilerini cihaz ayarlarından temizleyerek veya oyunu kaldırarak yerel kayıtları silebilirsin.
+
+Yerel ağda oyun
+
+Lobi açtığında veya bir lobiye katıldığında oyun, cihazların birbirini bulması ve maçın yürütülmesi için yerel ağ bağlantısını kullanır. Lobi kodu ve bağlantı bilgileri aynı ağdaki cihazlarca görülebilir. Lobi sahibi cihaz, katılımcıların yerel IP adreslerine bağlantı sırasında erişebilir. Takma ad, avatar, takım, hazır durumu, oyun hamleleri, puan ve çizimler lobi sahibi cihaz üzerinden ilgili oyunculara iletilir. Maç bilgileri oturum için bellekte tutulur ve oturum kapatılınca uygulama tarafından kalıcı olarak saklanmaz.
+
+Bağlantı şifreli değildir. Yalnızca güvendiğin bir ağda ve tanıdığın kişilerle oyna. Takma adında ve çizimlerinde kişisel bilgi paylaşma. Başka oyuncuların kendi cihazlarında aldığı ekran görüntülerini kontrol edemeyiz.
+
+Verilerin kullanımı
+
+Oyun verileri geliştiricinin sunucusuna gönderilmez. Uygulamada reklam, analiz veya izleme hizmeti yoktur. Kişisel veriler satılmaz. Oyun mikrofon, kamera, kişiler veya kesin konum bilgisine erişmez. Google Play ve işletim sisteminin kendi hizmetleri onların gizlilik kurallarına tabidir.
+
+Destek ve silme talepleri
+
+Destek için e-posta gönderirsen adresin ve mesajın yalnızca talebini yanıtlamak için işlenir. Yazışmalar, yasal bir saklama yükümlülüğü olmadığı sürece talep sonuçlandığında silinir. Gizlilik soruları ve silme talepleri için h.emregulen@gmail.com adresine yazabilirsin.
